@@ -15,7 +15,7 @@
 ## Spring Security Architecture
 
 <img src="https://github.com/user-attachments/assets/2e8a7361-3994-4765-9440-03183d33e41d" alt="image" width="500" height="300">
-
+   
 1. 사용자의 요청이 서버로 들어온다.(유저가 로그인 시도 http request)
 2. Authotication Filter가 요청을 가로채고 Authotication Manager로 요청 위임
 3. Authotication Manager는 등록된 Authotication Provider를 조회하며 인증 요구
