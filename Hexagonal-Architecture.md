@@ -1,9 +1,7 @@
-## Hexagonal Architecture
-
-### Hexagonal Architecture란?
+## Hexagonal Architecture란?
 `Hexagonal Architecture`(헥사고날 아키텍처)는 소프트웨어 설계의 한 방법론으로, 시스템을 다양한 독립적인 모듈로 나누어 각각의 모듈이 서로 독립적으로 개발되고 테스트될 수 있도록 하는 것을 목표로 한다. 이는 클린 아키텍처(Clean Architecture)나 포트와 어댑터 아키텍처(Ports and Adapters Architecture)라고도 불린다. Alistair Cockburn에 의해 제안된 이 아키텍처는 애플리케이션의 핵심 비즈니스 로직을 외부 환경과 독립적으로 만들고, 다양한 외부 서비스나 사용자 인터페이스와의 통합을 유연하게 할 수 있도록 돕는다.
 
-### Hexagonal Architecture의 주요 구성 요소
+## Hexagonal Architecture의 주요 구성 요소
 ![image](https://github.com/user-attachments/assets/3336da96-6714-4fde-90ea-f53e1a68b98d)
 
 #### 1. 핵심 도메인 (Core Domain)
@@ -18,7 +16,7 @@
 - 어댑터는 포트를 구현하여 실제로 외부 시스템과 상호작용하는 부분이다. 예를 들어, 데이터베이스 어댑터, 웹 어댑터, 메시징 시스템 어댑터 등이 있다. 어댑터는 포트에 정의된 인터페이스를 구현하여 핵심 도메인과의 통신을 담당한다.
 - 예를 들어, `OrderController`는 HTTP 요청을 받아 `OrderService`에 전달하는 입력 어댑터이고, `JpaOrderRepository`는 JPA를 사용하여 데이터베이스와 상호작용하는 출력 어댑터이다.
 
-### Hexagonal Architecture의 장점
+## Hexagonal Architecture의 장점
 
 #### 1. 유지보수성
 - 비즈니스 로직과 인프라스트럭처 코드의 분리를 통해 코드의 복잡성을 줄이고, 유지보수를 용이하게 한다.
@@ -37,7 +35,7 @@
 #### 5. 의존성 규칙
 - 의존성은 항상 바깥쪽에서 안쪽으로 향한다. 즉, 어댑터가 포트와 핵심 도메인에 의존하지만, 포트와 핵심 도메인은 어댑터에 의존하지 않는다.
 
-### Hexagonal Architecture의 예시
+## Hexagonal Architecture의 예시
 
 ```java
 // Core Domain
@@ -101,7 +99,7 @@ public class JpaOrderRepository implements OrderRepository {
 }
 ```
 
-### 왜 Hexagonal Architecture를 사용하는가?
+## 왜 Hexagonal Architecture를 사용하는가?
 
 #### 1. 복잡한 시스템의 모듈화
 - 헥사고널 아키텍처는 복잡한 시스템을 모듈화하여 각각의 모듈이 독립적으로 개발되고 테스트될 수 있도록 한다. 이는 코드의 이해와 유지보수를 용이하게 만든다.
@@ -115,7 +113,7 @@ public class JpaOrderRepository implements OrderRepository {
 #### 4. 테스트 용이성
 - 비즈니스 로직이 외부 시스템과 분리되어 있어 단위 테스트와 통합 테스트가 용이하다. 이는 품질 높은 소프트웨어를 개발하는 데 큰 도움이 된다.
 
-### SOLID 원칙과의 연관성
+## SOLID 원칙과의 연관성
 
 헥사고널 아키텍처는 SOLID 원칙과 잘 맞아떨어진다. SOLID 원칙은 객체 지향 프로그래밍에서 코드의 유지보수성과 확장성을 높이기 위한 다섯 가지 원칙을 말한다.
 
@@ -134,5 +132,5 @@ public class JpaOrderRepository implements OrderRepository {
 #### 5. 의존 역전 원칙 (Dependency Inversion Principle, DIP)
 - 고수준 모듈은 저수준 모듈에 의존해서는 안 된다. 둘 다 추상화에 의존해야 한다. 헥사고널 아키텍처에서 도메인은 포트에 의존하고, 포트는 어댑터에 의존하지 않는 구조로 이 원칙을 준수한다.
 
-### 마무리
+## 마무리
 `Hexagonal Architecture`는 복잡한 시스템을 모듈화하고 유지보수성을 높이며, 변경 사항이 발생해도 안정적인 시스템을 유지할 수 있게 도와준다. 비즈니스 로직을 외부 환경과 독립적으로 유지할 수 있어, 다양한 요구사항 변화에 유연하게 대응할 수 있다. 이러한 구조 덕분에 애플리케이션은 변경에 유연하게 대응할 수 있고, 다양한 외부 시스템과 쉽게 통합될 수 있다. SOLID 원칙과의 조화를 통해 헥사고널 아키텍처는 더욱 강력하고 유연한 소프트웨어 설계를 가능하게 한다.
