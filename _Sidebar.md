@@ -16,6 +16,7 @@
 - 🗒️ [요구사항 명세서](요구사항-명세서)
 
 # 📚 Study
+- [Hexagonal Architecture](Hexagonal-Architecture)
 - [JVM](JVM)
 - [GC](GC)
 - [Thread pool](Thread-pool)
