@@ -1,1 +1,1 @@
-Welcome to the J4JG wiki!
+잡포자기 : Follow Your Dream 위키에 오신 것을 환영합니다!
