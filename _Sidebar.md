@@ -1,3 +1,8 @@
 # [📌 Rules](Rules)
-- [Ground Rule](Ground#Rule)
+- [Ground Rule](GroundRule)
+
 - [Convention](Convention)
+- DB
+- Commit Message
+- Naming
+- 
