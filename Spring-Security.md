@@ -11,4 +11,11 @@
 인증(Authentication) : 해당 사용자가 본인이 맞는지 확인하는 절차 
 
 인가(Authorization) : 인증된 사용자가 요청한 자원에 접근 가능한지를 결정하는 절차
+    
+## Spring Security Architecture
+
+![image](https://github.com/user-attachments/assets/2e8a7361-3994-4765-9440-03183d33e41d)
+
+
+
 
