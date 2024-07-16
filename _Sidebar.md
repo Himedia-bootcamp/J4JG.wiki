@@ -1,3 +1,3 @@
 # [📌 Rules](Rules)
-- [Ground Rule](Ground Rule)
+- [Ground Rule](Ground_Rule)
 - [Convention](Convention)
