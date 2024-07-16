@@ -13,15 +13,21 @@
     
 ## Spring Security Architecture
 
-<img src="https://github.com/user-attachments/assets/2e8a7361-3994-4765-9440-03183d33e41d" alt="image" width="500" height="300">
+<img src="https://github.com/user-attachments/assets/2e8a7361-3994-4765-9440-03183d33e41d" alt="image" width="500" height="350">
    
 1. 사용자의 요청이 서버로 들어온다.(유저가 로그인 시도 http request)
-2. Authotication Filter가 요청을 가로채고 AuthoticationManager로 요청 위임
-3. Authotication Manager는 등록된 AuthoticationProvider를 조회하며 인증 요구
-4. Authotication Provider가 실제 데이터를 조회하여 UserDetails결과를 돌려준다.
+2. AuthoticationFilter가 요청을 가로채고 AuthoticationManager로 요청 위임
+3. AuthoticationManager는 등록된 AuthoticationProvider를 조회하며 인증 요구
+4. AuthoticationProvider가 실제 데이터를 조회하여 UserDetails결과를 돌려준다.
 5. 결과는 SecurityContextHolder에 저장되어 있는 유저 정보를 Spring Controller에서 사용할 수 있게 된다.
+   
+## Spring Security 내부 구조
 
-
-
-
+<img src="https://github.com/user-attachments/assets/79e33ccd-a56c-4a60-aa4d-22d9b394d75e" alt="image" width="500" height="350">
+   
+1. 사용자가 자격 증명 정보를 제출하면, AbstractAuthenticationProcessingFilter가 Authentication 객체 생성
+2. Authentication 객체가 AuthenticaitonManager 에게 전달
+3. 인증에 실패 -> 로그인 된 유저정보가 저장된 SecurityContextHolder의 값이 지워지고 RememberMeService.joinFail()실행, AuthenticationFailureHandler 실행
+4. 인증에 성공 -> SessionAuthenticationStrategy가 새로운 로그인이 되었음을 알리고 Authentication이 SecurityContextHolder에 저장됨, 이후 SecurityContextPersistenceFilter가 SecurityContext를 HttpSession에 저장하면서 로그인 세션 정보 저장됨
+5. RememberMeServices.loginSuccess()실행, ApplicationEventPublisher가 InteractiveAuthenticationSuccessEvent발생, AuthenticationSuccessHandler 실행
 
