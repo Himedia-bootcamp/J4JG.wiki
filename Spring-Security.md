@@ -31,3 +31,30 @@
 4. 인증에 성공 -> SessionAuthenticationStrategy가 새로운 로그인이 되었음을 알리고 Authentication이 SecurityContextHolder에 저장됨, 이후 SecurityContextPersistenceFilter가 SecurityContext를 HttpSession에 저장하면서 로그인 세션 정보 저장됨
 5. RememberMeServices.loginSuccess()실행, ApplicationEventPublisher가 InteractiveAuthenticationSuccessEvent발생, AuthenticationSuccessHandler 실행
 
+-----
+Authentication
+
+Authotication Filter
+
+Authotication Manager
+
+Authotication Provider
+
+Security Context :   
+Authentication 객체가 직접 저장되는 저장소
+언제든지 Authentication 객체를 꺼내서 사용할 수 있도록 제공되는 클래스   
+ThreadLocal 에 저장되어서 같은 스레드라면 전역적으로 어디든 접근 가능하다.
+
+SecurityContextHolder :   
+Security Context 를 관리하는 객체
+전략에 따라 SecurityContext를 갖는 범위가 다르다.
+* MODE_THREADLOCAL   
+    요청을 처리하는 하나의 스레드에서만 SecurityContext를 공유한다.
+    스레드당 SecurityContext 할당
+    요청이 끝나면 스레드에서 지워줘야한다
+    비동기-멀티스레드 처리시 다른 스레드에서는 인증정보가 없을 수 있으니 주의해야한다
+* MODE_INHERITABLETHREADLOCAL
+    메인스레드와 자식스레드에 관해 동일한 SecurityContext를 유지한다. ( parent, child 스레드는 동일한 SecurityContext를 갖는다)
+* MODE_GLOBAL
+    응용 프레그램에서 하나의 SecurityContext를 생성한다.
+
