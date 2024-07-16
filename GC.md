@@ -77,7 +77,7 @@ GC 튜닝은 애플리케이션의 성능을 최적화하는 중요한 작업입
 -Xms와 -Xmx 옵션을 사용하여 힙 메모리의 초기 크기와 최대 크기를 설정합니다.
 
 ```
-java -Xms512m -Xmx4g MyApplication
+java -Xms512m -Xmx4g (MyApplication)
 ```
 
 GC 옵션 설정:
@@ -85,7 +85,7 @@ GC 옵션 설정:
 애플리케이션의 특성에 맞는 GC를 선택하고, 관련 옵션을 설정.
 
 ```
-java -XX:+UseG1GC -XX:MaxGCPauseMillis=200 MyApplication
+java -XX:+UseG1GC -XX:MaxGCPauseMillis=200 (MyApplication)
 ```
 
 GC 로그 확인:
@@ -93,7 +93,7 @@ GC 로그 확인:
 GC 로그를 활성화하여 가비지 컬렉션이 어떻게 수행되는지 모니터링.
 
 ```
-java -Xlog:gc* MyApplication
+java -Xlog:gc (MyApplication)
 ```
 
 ## JVM 모니터링 도구 사용:
