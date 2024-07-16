@@ -1,3 +1,4 @@
+# [🏠 Main](Main)
 # [📌 Rules](Rules)
 - [Ground Rule](Ground_Rule)
 - [Git Branch 전략](Git_Branch_전략)
