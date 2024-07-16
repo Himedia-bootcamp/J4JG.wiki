@@ -1,2 +1,2 @@
 # [📌 Rules](Rules)
-- Convention(Convention)
+- [Convention](Convention)
