@@ -1,6 +1,6 @@
 # [🏠 Main](Home)
 # 📌 Rules
-- [Ground Rule](Ground_Rule)
+- [Ground Rule](GroundRule)
 - [Git Branch 전략](Git_Branch_전략)
 - [Issue Convention](Issue_Convention)
 - [PR Convention](PR_Convention)
