@@ -1,5 +1,5 @@
 # [🏠 Main](Home)
-# [📌 Rules](Rules)
+# 📌 Rules
 - [Ground Rule](Ground_Rule)
 - [Git Branch 전략](Git_Branch_전략)
 - [Issue Convention](Issue_Convention)
@@ -10,7 +10,7 @@
 - [Test Code Convention](Test_Code_Convention)
 - [Swagger Convention](Swagger_Convention)
 
-# [📄 Document](Document)
+# 📄 Document
 - 🚀 [Trouble Shooting](Trouble_Shooting)
 - 📝 [API 명세서](API_명세서)
 - 🗒️ [요구사항 명세서](요구사항_명세서)
