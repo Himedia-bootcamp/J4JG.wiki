@@ -13,6 +13,7 @@
     
 ## Spring Security Architecture
 
+<img src="https://yummi-image-1.s3.amazonaws.com/image-acb2ac95-68a4-4b43-87e5-22cbf4d4dd06.jpg" alt="image" width="500" height="350">
 <img src="https://github.com/user-attachments/assets/2e8a7361-3994-4765-9440-03183d33e41d" alt="image" width="500" height="350">
    
 1. 사용자의 요청이 서버로 들어온다.(유저가 로그인 시도 http request)
