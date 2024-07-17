@@ -17,6 +17,7 @@
 
 # 📚 Study
 - [Hexagonal Architecture](Hexagonal-Architecture)
+- [SOLID](SOLID)
 - [JVM](JVM)
 - [GC](GC)
 - [Thread pool](Thread-pool)
