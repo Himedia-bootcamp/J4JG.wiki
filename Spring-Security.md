@@ -50,12 +50,6 @@ SecurityContextHolder :
 Security Context 를 관리하는 객체
 전략에 따라 SecurityContext를 갖는 범위가 다르다.
 * MODE_THREADLOCAL   
-    요청을 처리하는 하나의 스레드에서만 SecurityContext를 공유한다.
-    스레드당 SecurityContext 할당
-    요청이 끝나면 스레드에서 지워줘야한다
-    비동기-멀티스레드 처리시 다른 스레드에서는 인증정보가 없을 수 있으니 주의해야한다
-* MODE_INHERITABLETHREADLOCAL
-    메인스레드와 자식스레드에 관해 동일한 SecurityContext를 유지한다. ( parent, child 스레드는 동일한 SecurityContext를 갖는다)
-* MODE_GLOBAL
-    응용 프레그램에서 하나의 SecurityContext를 생성한다.
+* MODE_INHERITABLETHREADLOCAL   
+* MODE_GLOBAL   
 
