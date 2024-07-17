@@ -53,3 +53,16 @@ Security Context 를 관리하는 객체
 * MODE_INHERITABLETHREADLOCAL   
 * MODE_GLOBAL   
 
+# JWT
+
+Json Web Token  
+<img src="https://github.com/user-attachments/assets/441aad40-37c9-45ec-a4f0-e9c83073b83b" alt="image" width="400" height="250">   
+header : jwt명시, 사용된 암호화 알고리즘   
+payload : 정보   
+signature : 암호화 알고리즘   
+로 구성되어 있다.   
+내부정보를 단순히 BASE64 방식으로 인코딩 하기 때문에 외부에서 쉽게 디코딩 할 수 있다. => 외부에서 열람해도 되는 정보를 담아야 한다.   
+발급처에 대한 보장 및 검증을 확실하게 해야하는 경우에 사용된다.
+   
+암호화 방식에는 양방향과 단방향이 있다. 
+   
