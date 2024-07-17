@@ -74,6 +74,10 @@ AbortPolicy, CallerRunsPolicy, DiscardPolicy, DiscardOldestPolicy 등의 작업 
 
 ThreadFactory를 사용하여 스레드의 이름, 우선순위 등을 설정. 디버깅과 모니터링 용이. <br>
 
+<br>
+
+---
+
 연관된 개념들
 
 Future와 CompletableFuture
