@@ -57,10 +57,10 @@ Shenandoah GC:
 ## JDK 버전과 GC 선택
 JDK 버전마다 지원하는 GC의 종류와 최적화가 다름. 최신 버전의 JDK를 사용하면 더 많은 GC 옵션과 성능 최적화를 활용할 수 있다.
 
-JDK 8: Serial GC, Parallel GC, CMS GC, G1 GC
-JDK 9: Serial GC, Parallel GC, CMS GC, G1 GC (기본)
-JDK 11: Serial GC, Parallel GC, G1 GC (기본), ZGC
-JDK 12+: Serial GC, Parallel GC, G1 GC (기본), ZGC, Shenandoah GC
+JDK 8: Serial GC, Parallel GC, CMS GC, G1 GC <br>
+JDK 9: Serial GC, Parallel GC, CMS GC, G1 GC (기본) <br>
+JDK 11: Serial GC, Parallel GC, G1 GC (기본), ZGC <br>
+JDK 12+: Serial GC, Parallel GC, G1 GC (기본), ZGC, Shenandoah GC <br>
 
 ## 경량 스레드(가상 스레드)와 GC
 경량 스레드(가상 스레드)는 Project Loom의 일환으로 도입된 기능. 이는 많은 수의 스레드를 효율적으로 처리할 수 있도록 설계되었으며, GC와는 별개의 개념이지만 대규모 동시성 처리를 위한 부분.
@@ -74,7 +74,7 @@ GC 튜닝은 애플리케이션의 성능을 최적화하는 중요한 작업입
 
 힙 메모리 크기 조정:
 
--Xms와 -Xmx 옵션을 사용하여 힙 메모리의 초기 크기와 최대 크기를 설정합니다.
+-Xms와 -Xmx 옵션을 사용하여 힙 메모리의 초기 크기와 최대 크기를 설정.
 
 ```
 java -Xms512m -Xmx4g (MyApplication)
